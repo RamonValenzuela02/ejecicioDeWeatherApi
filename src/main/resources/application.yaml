@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: demo
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: "true"
+          starttls:
+            enable: "true"
+
+weather:
+  api:
+    base-url: https://api.weatherapi.com/v1
+    key: ${WEATHER_API_KEY}
+    ciudad: CABA
+
+climalert:
+  email:
+    destinatarios:
+      - admin@clima.com
+      - emergencias@clima.com
+      - meteorologia@clima.com
